@@ -1,2 +1,5 @@
 /dist/server/
 /.local-data/
+/output/
+__pycache__/
+.venv/
